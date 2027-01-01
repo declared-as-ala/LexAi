@@ -18,8 +18,6 @@ from app.db.migrate import run_startup_migrations
 from app.db.session import SessionLocal
 from app.services.ingestion.recovery import recover_interrupted_documents
 
-import utils.transport
-import utils.session
 configure_logging()
 logger = get_logger(__name__)
 
